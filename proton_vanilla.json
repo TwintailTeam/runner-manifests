@@ -4,6 +4,17 @@
   "aarch64_supported": true,
   "versions": [
     {
+      "version": "11.0-20261203-proton-vanilla",
+      "url": "https://github.com/loathingKernel/Proton/releases/download/plop-11.0-20261203/proton-plop-11.0-20261203-x86_64.tar.xz",
+      "urls": {
+        "x86_64": "https://github.com/loathingKernel/Proton/releases/download/plop-11.0-20261203/proton-plop-11.0-20261203-x86_64.tar.xz",
+        "aarch64": "https://github.com/loathingKernel/Proton/releases/download/plop-11.0-20261203/proton-plop-11.0-20261203-arm64.tar.xz",
+        "x86_64_hash": "6637c9cfa7bc3c5d21dc2072940545ba7fb00db16ed4db58475d3ef3d5eb4e5b",
+        "aarch64_hash": "129c600354007980d700758af71e66a74554924fdaf3574fbe192ed194bdc69e"
+      },
+      "hash": "6637c9cfa7bc3c5d21dc2072940545ba7fb00db16ed4db58475d3ef3d5eb4e5b"
+    },
+    {
       "version": "11.0-20261014-proton-vanilla",
       "url": "https://github.com/loathingKernel/Proton/releases/download/plop-11.0-20261014/proton-plop-11.0-20261014-x86_64.tar.xz",
       "urls": {
