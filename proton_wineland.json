@@ -4,6 +4,17 @@
   "aarch64_supported": false,
   "versions": [
     {
+      "version": "11.0-20261226-proton-wineland",
+      "url": "https://github.com/nanomatters/proton-salkim/releases/download/wineland-11.0-20261226/proton-wineland-11.0-20261226-x86_64.tar.xz",
+      "urls": {
+        "x86_64": "https://github.com/nanomatters/proton-salkim/releases/download/wineland-11.0-20261226/proton-wineland-11.0-20261226-x86_64.tar.xz",
+        "aarch64": "",
+        "x86_64_hash": "07727158a06286d0475ffe0fe5ed72b2216eeaaa1d4f4fbbfd9e7fc9a44546de",
+        "aarch64_hash": ""
+      },
+      "hash": "07727158a06286d0475ffe0fe5ed72b2216eeaaa1d4f4fbbfd9e7fc9a44546de"
+    },
+    {
       "version": "11.0-20261222-proton-wineland",
       "url": "https://github.com/nanomatters/proton-salkim/releases/download/wineland-11.0-20261222/proton-wineland-11.0-20261222-x86_64.tar.xz",
       "urls": {
